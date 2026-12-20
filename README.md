@@ -22,7 +22,7 @@
 
 ### Languages
 
-[![Languages](https://skillicons.dev/icons?i=py,cpp,ts,js)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=py,cpp,ts,js" height="48" /> <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" height="48" />
 
 ### Frameworks & Libraries
 
